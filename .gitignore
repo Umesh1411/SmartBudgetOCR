@@ -62,3 +62,13 @@ SmartBudgetOCR/.metadata
 # -------------------------
 .DS_Store
 Thumbs.db
+
+# Local development and sensitive receipt artifacts
+.venv/
+.env.*
+!.env.example
+*.pem
+*.key
+*serviceAccount*.json
+*service-account*.json
+backend/temp_*
